@@ -1,0 +1,9 @@
+pandas
+matplotlib
+scikit-learn
+folium
+requests
+beautifulsoup4
+lxml
+dash
+plotly
